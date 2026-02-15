@@ -1,0 +1,30 @@
+# KiCad auto-generated files
+*-backups/
+_autosave-*
+*.kicad_pcb-bak
+*.kicad_sch-bak
+#auto_saved_files#
+
+# Lock files
+*.lck
+~*.lck
+
+# Cache files
+fp-info-cache
+*-cache.lib
+*.kicad_prl
+
+# Reports and logs
+*.rpt
+*.csv
+*.pos
+*.drl
+
+# Production files (optional - uncomment if you don't want to version control gerbers)
+# production*/
+# *.gbr
+# *.gbrjob
+
+# OS files
+.DS_Store
+Thumbs.db
