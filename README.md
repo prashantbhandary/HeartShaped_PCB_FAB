@@ -7,6 +7,7 @@ KiCad PCB design project for a heart-shaped circuit board.
 - **heart_next_pcb.kicad_pcb** - PCB layout
 - **heart_next_pcb.kicad_sch** - Schematic design
 - **heart_next_pcb.kicad_pro** - Project configuration
+<img width="1027" height="879" alt="image" src="https://github.com/user-attachments/assets/2f1bc76f-c563-4212-a47e-66a60102bb56" />
 
 ## Production Files
 
