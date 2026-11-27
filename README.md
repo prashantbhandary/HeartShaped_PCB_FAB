@@ -1,10 +1,12 @@
 # Heart Next PCB
 
+[![DOI](https://img.shields.io/badge/DOI-10.13140%2FRG.2.2.24811.17444-blue)](https://doi.org/10.13140/RG.2.2.24811.17444)
+
 KiCad PCB design project for a heart-shaped circuit board.
 
 ## Paper
 This project is described in a technical report:
-**A Code-Free "Breathing" LED Heart: 555 Triangle-Ramp Generation with an Emitter-Follower LED Driver: Design Note** — **Prashant Bhandari**, 2026. [Read the paper](https://bhandari-prashant.com.np/publications)
+**A Code-Free "Breathing" LED Heart: 555 Triangle-Ramp Generation with an Emitter-Follower LED Driver: Design Note** — **Prashant Bhandari**, 2026. [Read the paper](https://www.researchgate.net/publication/418425722) · DOI: [10.13140/RG.2.2.24811.17444](https://doi.org/10.13140/RG.2.2.24811.17444)
 
 ## Project Files
 
